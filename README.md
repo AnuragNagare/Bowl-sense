@@ -122,10 +122,7 @@ and cuts between angles, so foot-contact and stride detection will fail or be lo
   one with a warning.
 - The key-frame tools use whichever API is installed.
 
-## Footage and licences
 
-Use your own clips, or clips shared with permission. Do not publish broadcast footage, or videos
-rendered from it. MediaPipe is Apache-2.0. This repo is MIT.
 
 ## Project layout
 
@@ -162,3 +159,11 @@ data/labels.example.json    label format for evaluation
 ```bash
 pytest -q
 ```
+
+
+
+https://github.com/user-attachments/assets/fa8e71e1-7534-4525-94e6-fadd77c27536
+
+
+
+
